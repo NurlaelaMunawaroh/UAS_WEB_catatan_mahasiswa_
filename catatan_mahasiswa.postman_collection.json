@@ -1,0 +1,896 @@
+{
+  "info": {
+    "_postman_id": "f9f4853b-7d75-462c-b5ca-78e44eb86614",
+    "name": "catatan_mahasiswa",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54343794"
+  },
+  "item": [
+    {
+      "name": "register",
+      "request": {
+        "auth": {
+          "type": "inherit"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Nurlaela Munawaroh\",\r\n    \"email\": \"nurlaela08@gmail.com\",\r\n    \"password\": \"88888888\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/register",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Nurlaela Munawaroh\",\r\n    \"email\": \"ellaell801@gmail.com\",\r\n    \"password\": \"11111111\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/login",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "matakuliah",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0owk}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\": 4,\r\n    \"nama_matakuliah\": \"Mobile Programing\",\r\n    \"sks\": 4,\r\n    \"nama_dosen\": \"Nicolaus euclides Wahyu, S.KOM.,M.CS.,\",\r\n    \"hari\": \"Selasa\",\r\n    \"jam\": \"11:00\",\r\n    \"ruang_kelas\": \"R2.1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/matakuliah",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "matakuliah"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "matakuliah",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\": 2,\r\n    \"nama_matakuliah\": \"Web Programming Lanjut\",\r\n    \"sks\": 3,\r\n    \"nama_dosen\": \"Sunaryono M.Kom\",\r\n    \"hari\": \"Selasa\",\r\n    \"jam\": \"09:00\",\r\n    \"ruang_kelas\": \"R2.1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/matakuliah",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "matakuliah"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "matakuliah",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\": 2,\r\n    \"nama_matakuliah\": \"Web Programming Lanjut\",\r\n    \"sks\": 3,\r\n    \"nama_dosen\": \"Sunaryono M.Kom\",\r\n    \"hari\": \"Selasa\",\r\n    \"jam\": \"09:00\",\r\n    \"ruang_kelas\": \"R2.1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/matakuliah/7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "matakuliah",
+            "7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "matakuliah",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\": 2,\r\n    \"nama_matakuliah\": \"Web Programming Lanjut\",\r\n    \"sks\": 3,\r\n    \"nama_dosen\": \"Sunaryono M.Kom\",\r\n    \"hari\": \"jumat\",\r\n    \"jam\": \"09:00\",\r\n    \"ruang_kelas\": \"R2.1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/matakuliah/7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "matakuliah",
+            "7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "matakuliah",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\": 2,\r\n    \"nama_matakuliah\": \"Web Programming Lanjut\",\r\n    \"sks\": 3,\r\n    \"nama_dosen\": \"Sunaryono M.Kom\",\r\n    \"hari\": \"jumat\",\r\n    \"jam\": \"09:00\",\r\n    \"ruang_kelas\": \"R2.1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/matakuliah/7",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "matakuliah",
+            "7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tugas",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0owk}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 4,\r\n    \"nama_matakuliah\": \"Web Programing\",\r\n    \"judul_tugas\": \"Membuat Protofolio\",\r\n    \"deskripsi\": \"Tentang identitas diri\",\r\n    \"deadline\": \"2026-07-4\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tugas",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tugas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tugas",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 1,\r\n    \"nama_matakuliah\": \"Kecerdasan Buatan\",\r\n    \"judul_tugas\": \"Membuat Paper\",\r\n    \"deskripsi\": \"Studi Kasus Clustering K-Means\",\r\n    \"deadline\": \"2026-07-4\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tugas",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tugas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tugas",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 1,\r\n    \"nama_matakuliah\": \"Kecerdasan Buatan\",\r\n    \"judul_tugas\": \"Membuat Paper\",\r\n    \"deskripsi\": \"Studi Kasus Clustering K-Means\",\r\n    \"deadline\": \"2026-07-4\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tugas/3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tugas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tugas",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 1,\r\n    \"nama_matakuliah\": \"Kecerdasan Buatan\",\r\n    \"judul_tugas\": \"Membuat Paper\",\r\n    \"deskripsi\": \"Studi Kasus Clustering K-Means\",\r\n    \"deadline\": \"2026-07-7\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tugas/3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tugas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "tugas",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" : 1,\r\n    \"nama_matakuliah\": \"Kecerdasan Buatan\",\r\n    \"judul_tugas\": \"Membuat Paper\",\r\n    \"deskripsi\": \"Studi Kasus Clustering K-Means\",\r\n    \"deadline\": \"2026-07-7\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/tugas/3",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "tugas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "materi",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0owk}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "type": "text",
+              "uuid": "1a904a5e-2533-4b1f-8138-3999ca093291",
+              "value": "4"
+            },
+            {
+              "key": "nama_matakuliah",
+              "type": "text",
+              "uuid": "cb97e236-1feb-407b-b45d-c2acb8d801f9",
+              "value": "Web Programming Lanjut"
+            },
+            {
+              "key": "judul_materi",
+              "type": "text",
+              "uuid": "f2f4d9f1-c6d1-48b9-bd90-378d1c656a7b",
+              "value": "UAS"
+            },
+            {
+              "key": "catatan",
+              "type": "text",
+              "uuid": "fe49c4ad-a8d5-47d1-a647-7049fbdb0556",
+              "value": "Pertemuan 14"
+            },
+            {
+              "key": "file_materi",
+              "type": "file",
+              "uuid": "2ca267b8-de6b-46d2-a3bf-d74be75dcff6",
+              "src": "postman-cloud:///1f172b80-f7ec-4070-a53b-8a1f3e35ace5"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/materi",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "materi"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "materi",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "materi",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "materi",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "user_id",
+              "type": "text",
+              "uuid": "983aa4ac-8940-41df-906e-81622492ea2a",
+              "value": "2"
+            },
+            {
+              "key": "nama_matakuliah",
+              "type": "text",
+              "uuid": "466459df-9a26-4076-87a5-574a8fab08bb",
+              "value": "Web Programming Lanjut"
+            },
+            {
+              "key": "judul_materi",
+              "type": "text",
+              "uuid": "ee7c79f6-6774-491c-8e51-4715e82ebdad",
+              "value": "jurnal data mining"
+            },
+            {
+              "key": "catatan",
+              "type": "text",
+              "uuid": "ae76142f-8d67-46c7-9762-655135fea608",
+              "value": "pertemuan 1"
+            },
+            {
+              "key": "file_materi",
+              "type": "file",
+              "uuid": "2151da2f-adcd-4b5c-87e7-c86af7eb4b9a",
+              "src": "postman-cloud:///1f16d4d6-a8de-46f0-a05f-e0e0d930cee8"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/materi/1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "materi",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "catatan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0owk}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" :4,\r\n    \"judul\": \"Pertemuan 4\",\r\n    \"isi_catatan\": \"UAS\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/catatan",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "catatan"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "catatan",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" :1,\r\n    \"judul\": \"Pertemuan 1\",\r\n    \"isi_catatan\": \"Belajar Laravel Sanctum\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/catatan",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "catatan"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "catatan",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" :1,\r\n    \"judul\": \"Pertemuan 1\",\r\n    \"isi_catatan\": \"Belajar Laravel Sanctum\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/catatan/1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "catatan",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "catatan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0bbb}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"user_id\" :1,\r\n    \"judul\": \"Pertemuan 1\",\r\n    \"isi_catatan\": \"Belajar Laravel Sanctum\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/catatan/1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "catatan",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": " http://localhost:8000/api/register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Uswa\",\r\n    \"email\": \"us@email.com\",\r\n    \"password\": \"12345678\",\r\n    \"nim\": \"STI202303369\",\r\n    \"jurusan\": \"Teknik Informatika\",\r\n    \"semester\": 6\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_secret_0bbb",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_111a",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_0owk",
+      "secret": true
+    }
+  ]
+}
